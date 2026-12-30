@@ -1,86 +1,58 @@
-# Hi, I'm Hamed Nasser 👋
+# Hamed Nasser
 
-### Full Stack Developer | Laravel | PHP | Business Process Automation | Digital Transformation
+### I build custom Laravel systems that replace manual business processes
 
-I'm a Full Stack Developer with experience designing and building business applications that improve operational efficiency. My work focuses on transforming manual business processes into scalable digital solutions using Laravel, PHP, MySQL, JavaScript, and WordPress.
+Production tracking, HR, CRM, and self-service portals, designed around how your team actually works.
 
-Currently, I work as a **Software Engineer / IT Coordinator** at **Al Jawdah Group of Companies**, where I collaborate with production, sales, HR, and management teams to develop software that supports real business operations.
+I'm a full stack developer working inside a manufacturing group, alongside production, sales, HR, and management teams. I see how the work is really done before I write the software for it.
 
-## 🚀 Core Expertise
+**[Email me about your project](mailto:hamednasser89@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/hamed-nasser-835b3ab1)
 
-### Backend
+## What I can build for you
 
-* PHP
-* Laravel
-* MySQL
-* REST APIs
-* Authentication & Authorization
-* Database Design
+| You need to... | I build |
+| --- | --- |
+| See where every order stands | Production and workflow tracking systems |
+| Take HR off paper and email | Employee, attendance, and leave management |
+| Keep customers and sales in one place | CRM applications |
+| Let staff or customers help themselves | Secure portals with OTP verification |
+| Manage bookings without conflicts | Scheduling platforms with live slot validation |
+| Get found on Google | WordPress and WooCommerce sites with technical SEO |
 
-### Frontend
+## Selected work
 
-* JavaScript
-* jQuery
-* HTML5
-* CSS3
-* Bootstrap
-* Responsive UI Development
+**Production Intelligence System**<br>
+Tracks ceramic production orders across departments and workflows, giving managers one place to check progress and pull reports.
 
-### CMS & SEO
+**HR Management System**<br>
+Brings employee records, attendance, leave, and internal administrative workflows into one web application.
 
-* WordPress
-* WooCommerce
-* Technical SEO
-* Google Analytics
-* Google Search Console
+**Employee Self-Service Portal**<br>
+Employees verify themselves by OTP, then update their own information and job descriptions.
 
-### Business Solutions
+**Exhibition Match Making System**<br>
+Exhibitors and buyers book meetings with each other, with every time slot validated in real time.
 
-* HR Management Systems
-* CRM Applications
-* Production & Manufacturing Systems
-* Business Process Automation
-* ERP Workflow Understanding
+**Sales & CRM Application**<br>
+Handles customer records, sales activities, and the workflows around them.
 
-## 💼 Featured Projects
+**Corporate Websites & SEO**<br>
+Company websites built and optimized for performance, technical SEO, and analytics.
 
-### 🏭 Production Intelligence System
+## How I work
 
-A manufacturing management platform developed for ceramic production to monitor production orders, workflows, departments, and operational progress. The system improves production visibility and supports better decision-making through centralized data and reporting.
+1. **Understand the process.** We start with the problem and how your team handles it today, not with features.
+2. **Agree the scope.** You know what will be built before development starts.
+3. **Build in stages.** You see working software early and can correct the direction.
+4. **Launch and hand over.** Your team gets a system it knows how to use.
 
-### 👥 HR Management System
+## Tools
 
-A web-based HR solution that streamlines employee management, attendance, leave processes, and internal administrative workflows.
+**Backend:** PHP, Laravel, MySQL, REST APIs<br>
+**Frontend:** JavaScript, jQuery, Bootstrap, HTML5, CSS3<br>
+**CMS and SEO:** WordPress, WooCommerce, Google Analytics, Search Console<br>
+**Currently learning:** React, Docker
 
-### 🤝 Sales & CRM Application
+## Have a process that still runs on spreadsheets or paper?
 
-A customer relationship management system for handling customer records, sales activities, and business workflows.
-
-### 🌐 Corporate Website & SEO
-
-Developed and optimized corporate websites with a focus on performance, technical SEO, analytics integration, and improved search visibility.
-
-### 🧩 Employee Self-Service Portal
-
-A secure employee portal featuring OTP verification and self-service functionality for updating employee information and job descriptions.
-
-### 📅 Match Making System
-
-An exhibition meeting scheduling platform with real-time slot validation, helping exhibitors and buyers efficiently manage appointments.
-
-## 🌱 Currently Learning
-
-* React
-* Next.js
-* Odoo Development
-* Docker
-* TypeScript
-
-## 📫 Connect With Me
-
-* LinkedIn: [www.linkedin.com/in/hamed-nasser-835b3ab1](http://www.linkedin.com/in/hamed-nasser-835b3ab1)
-* Email: [hamednasser89@gmail.com](mailto:hamednasser89@gmail.com)
-
----
-
-> I enjoy building software that solves real business problems, automates workflows, and delivers measurable value to organizations.
+Tell me what it is and where it slows you down: **[hamednasser89@gmail.com](mailto:hamednasser89@gmail.com)**
